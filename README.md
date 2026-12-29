@@ -2,9 +2,16 @@
 
 **A dark sailing game. The sea is cold, the sky is heavy, and you are not alone out there.**
 
-You sail by hand, by wind and by lantern light, and you see it all through your own eyes. What waits on the water, and under it, is for you to find out.
+You wake on a black shore with empty hands. Build a fire, find a boat, and sail a drowned world by wind and lantern light, all seen through your own eyes.
 
-*Early, and in the making. Playtests go out by invitation only.*
+- **Sail by hand.** Real wind, real waves, and weather that turns on you.
+- **Fish, dive and explore.** Some of what lives down there is larger than your boat.
+- **Fight for your deck,** and make the boat your own.
+- **You don't sail alone.** A companion comes with you.
+
+What waits on the water, and under it, is for you to find out.
+
+*Early, and still being made. Playtests go out by invitation only.*
 
 ## Feedback
 
