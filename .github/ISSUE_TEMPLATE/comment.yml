@@ -1,0 +1,19 @@
+name: A comment
+description: What you liked, or did not
+title: "[comment] "
+labels: ["comment"]
+body:
+  - type: textarea
+    id: words
+    attributes:
+      label: "What would you like to say?"
+      description: "This page is public. Please write nothing private."
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where in the game?
+      placeholder: On the island, on the plank, on deck...
+    validations:
+      required: false

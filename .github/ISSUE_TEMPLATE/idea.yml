@@ -1,0 +1,19 @@
+name: An idea
+description: Something you would like to see in the game
+title: "[idea] "
+labels: ["idea"]
+body:
+  - type: textarea
+    id: words
+    attributes:
+      label: "Your idea"
+      description: "This page is public. Please write nothing private."
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where in the game?
+      placeholder: On the island, on the plank, on deck...
+    validations:
+      required: false

@@ -1,0 +1,32 @@
+name: A rating
+description: One to five, and why
+title: "[rating] "
+labels: ["rating"]
+body:
+  - type: dropdown
+    id: stars
+    attributes:
+      label: Rating
+      options:
+        - "5 of 5"
+        - "4 of 5"
+        - "3 of 5"
+        - "2 of 5"
+        - "1 of 5"
+    validations:
+      required: true
+
+  - type: textarea
+    id: words
+    attributes:
+      label: "Why? (may stay empty)"
+      description: "This page is public. Please write nothing private."
+    validations:
+      required: false
+  - type: input
+    id: where
+    attributes:
+      label: Where in the game?
+      placeholder: On the island, on the plank, on deck...
+    validations:
+      required: false
