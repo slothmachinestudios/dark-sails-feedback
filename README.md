@@ -1,10 +1,12 @@
 # Dark Sails: feedback
 
-What players say about **Dark Sails**, a small dark sailing and surfing game that is still being made. Notes from the game (press `F6` while you play) arrive here too.
+For everybody who was sent a playtest. Thank you for playing.
 
 **Write something:** [a bug](../../issues/new?template=bug.yml) · [a comment](../../issues/new?template=comment.yml) · [an idea](../../issues/new?template=idea.yml) · [a rating](../../issues/new?template=rating.yml)
 
-You need a free GitHub account. This page is public, so please write nothing private.
+Or press `F6` while you play: the note is filled in for you, and your browser opens to send it.
+
+You need a free GitHub account. **This page is public.** Please write nothing private, share no pictures or links of the game, and don't give away what you found in it.
 
 <!-- notes:start -->
 ## Bugs
