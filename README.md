@@ -7,5 +7,19 @@ What players say about **Dark Sails**, a small dark sailing and surfing game tha
 You need a free GitHub account. This page is public, so please write nothing private.
 
 <!-- notes:start -->
-Nothing yet. Be the first.
+## Bugs
+
+None yet.
+
+## Ideas
+
+None yet.
+
+## Comments
+
+None yet.
+
+## Ratings
+
+None yet.
 <!-- notes:end -->
