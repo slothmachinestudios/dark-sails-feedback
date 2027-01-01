@@ -26,9 +26,9 @@ You need a free GitHub account. **This page is public.** Please write nothing pr
 © Sloth Machine Studios. All rights reserved.
 
 <!-- notes:start -->
-## Bugs
+## Bugs (1)
 
-None yet.
+- no sprint on pressing shift, running sounds are too repetitive and not consistent with... ([#1](../../issues/1))
 
 ## Ideas
 
